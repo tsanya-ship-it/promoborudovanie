@@ -131,21 +131,21 @@
     .title__body h1 { max-width: 18ch; }
   }
   @media (max-width: 860px) {
-    /* телефон: кадры лентой в верхней половине экрана, текст внизу на полосе-скриме */
+    /* телефон: цех в верхней половине, текст ниже на сплошной подложке - не наезжает на кадр */
     .cover, .cover [data-v-stage] { background: var(--v-canvas); }
-    .cover__stack { top: -7svh; bottom: auto; height: 64svh; }   /* планшет: цех в верхней половине */
+    .cover__stack { top: 0; bottom: auto; height: 48svh; }
     .v-page .cover__img { object-position: 62% 50%; }
     .cover__scrim { background:
-      linear-gradient(to top, rgb(244 247 250 / .97) 0%, rgb(244 247 250 / .97) 48%, rgb(244 247 250 / .8) 56%, rgb(244 247 250 / 0) 66%),
-      linear-gradient(to bottom, rgb(244 247 250 / .75) 0%, rgb(244 247 250 / 0) 14%); }
+      linear-gradient(to top, rgb(244 247 250) 0%, rgb(244 247 250) 52%, rgb(244 247 250 / .85) 58%, rgb(244 247 250 / 0) 66%),
+      linear-gradient(to bottom, rgb(244 247 250 / .75) 0%, rgb(244 247 250 / 0) 12%); }
     .cover .title { padding-top: var(--v-5); padding-bottom: var(--v-4); justify-content: flex-start; }
     .title__head { flex-direction: column; gap: var(--v-1); }
-    .title__body { margin-top: auto; padding-block: 0 var(--v-4); }
-    .title__body .v-label { margin-bottom: var(--v-3); }
-    .title__body h1 { font-size: clamp(2rem, 1.1rem + 5.4vw, 3rem); max-width: none; }
+    .title__body { margin-top: auto; padding-block: var(--v-3) var(--v-3); }
+    .title__body .v-label { margin-bottom: var(--v-2); }
+    .title__body h1 { font-size: clamp(1.6rem, .9rem + 3.8vw, 2.3rem); line-height: 1.05; max-width: none; }
     .title__body .v-lede { margin-top: var(--v-3); font-size: var(--v-t-base); }
-    .title__cta { margin-top: var(--v-4); gap: var(--v-3); }
-    .title__price { max-width: none; padding: .6rem .8rem .65rem; }
+    .title__cta { margin-top: var(--v-3); gap: var(--v-3); }
+    .title__price { max-width: none; font-size: var(--v-t-sm); padding: .5rem .75rem .55rem; }
     /* подвал распадается на элементы колонки: подпись состояния уходит над текст, номер кадра остаётся внизу */
     .title__foot { display: contents; }
     .title__foot > span { order: 4; padding-top: var(--v-3); border-top: 1px solid var(--v-hair-strong); font-size: var(--v-t-xs); color: var(--v-ink); }
@@ -157,20 +157,7 @@
     .cover .title { padding-top: var(--v-4); }
     .title__head { flex-direction: row; align-items: baseline; padding-bottom: var(--v-3); }
     .title__head .v-label { font-size: .68rem; }
-    .cover__stack { top: -17svh; }   /* телефон: цех целиком над текстовой полосой */
     .title__price span { display: none; }   /* на телефоне вторая фраза уходит: цех должен остаться в кадре */
-  }
-  /* ноутбук: экран низкий, титул ужимаем, чтобы кнопка и цена остались над сгибом */
-  @media (min-width: 861px) and (max-height: 840px) {
-    .title__body { padding-block: var(--v-4) var(--v-4); }
-    .title__body .v-label { margin-bottom: var(--v-3); }
-    .title__body h1 { font-size: clamp(2.4rem, 1rem + 4.2vw, 4.6rem); }
-    .title__body .v-lede { margin-top: var(--v-4); font-size: var(--v-t-base); }
-    .title__cta { margin-top: var(--v-4); gap: var(--v-3); }
-    .title__price { max-width: 46ch; padding: .55rem .85rem .6rem; }
-    .cover .title { padding-block: var(--v-4) var(--v-3); }
-    .title__head { padding-bottom: var(--v-3); }
-    .title__foot { padding-top: var(--v-3); }
   }
 
   /* ---- оглавление: кинолента этапов -------------------------------------------- */
