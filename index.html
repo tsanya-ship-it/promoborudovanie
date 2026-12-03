@@ -123,6 +123,13 @@
     .title__price { padding: .5rem .8rem .55rem; }
     .title__foot { padding-top: var(--v-3); }
   }
+  @media (min-width: 861px) and (max-height: 700px) {
+    .title__body h1 { font-size: clamp(1.8rem, .3rem + 3vh + 1vw, 3rem); max-width: 16ch; }
+    .title__body .v-lede { margin-top: var(--v-2); }
+    .title__cta { margin-top: var(--v-2); gap: var(--v-2); }
+    .title__price { font-size: var(--v-t-sm); }
+    .cover .title { padding-block: var(--v-3) var(--v-2); }
+  }
   @media (max-width: 860px) {
     /* телефон: кадры лентой в верхней половине экрана, текст внизу на полосе-скриме */
     .cover, .cover [data-v-stage] { background: var(--v-canvas); }
